@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+vibe_images
+.env
+server/node_modules
+server/dist
+nul
